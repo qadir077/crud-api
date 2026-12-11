@@ -1,0 +1,29 @@
+
+# Dependencies
+node_modules/
+
+# Environment variables (JWT_SECRET, MongoDB URI)
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Test coverage
+coverage/
+
+# Build files
+dist/
+build/
