@@ -139,10 +139,27 @@ const loginUser = async (req, res) => {
     }
 };
 
+const logoutUser =async (req, res) =>{
+    try{
+        return res.status(200).json({
+            success: true,
+            message: "Logout sucessfully..."
+        });
+    } catch (error) {
+        console.error("Logout Error:", error);
+
+        return res.status(500).json({
+            success:false,
+            message: "Internal server error"
+        });
+    }
+};
+
 
 
 
 module.exports = {
     registerUser,
-    loginUser
+    loginUser,
+    logoutUser
 }
