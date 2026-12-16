@@ -95,12 +95,12 @@ const deleteMobile = async (req, res) =>{
     if(!mobile){
         return res.status(404).json({
             success: false,
-            message: "Mobile not found...",
+            message: "Mobile not found",
         });
     }
     res.status(200).json({
         success: true,
-        message: "Mobile deleted successfully...",
+        message: "Mobile deleted successfully",
     })
     } catch (error) {
         res.status(500).json({
