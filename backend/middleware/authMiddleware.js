@@ -1,5 +1,7 @@
 const verifyToken = require("../utils/verifyToken");
 
+
+
 const authMiddleware = (req, res, next) => {
  try{
     const authHeader = req.headers.authorization;
